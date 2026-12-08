@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="DataSourceManagerImpl" format="xml" multifile-model="true">
-    <data-source source="LOCAL" name="sbisms_db@localhost" uuid="8bc7cc50-0080-4ce8-802d-bffe0b0deca4">
+    <data-source source="LOCAL" name="SBISMS MySQL" uuid="07a9a249-35d5-4d03-a28b-96723712e4fc">
       <driver-ref>mysql.8</driver-ref>
       <synchronize>true</synchronize>
       <jdbc-driver>com.mysql.cj.jdbc.Driver</jdbc-driver>
